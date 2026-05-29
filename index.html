@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{
+    margin:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:#ff0000;
+}
+
+.fist{
+    width:250px;
+    animation:shake 2s infinite ease-in-out;
+}
+
+@keyframes shake{
+    0%,100%{
+        transform:translateY(0) scale(1);
+    }
+    50%{
+        transform:translateY(-10px) scale(1.05);
+    }
+}
+</style>
+</head>
+<body>
+
+<img src="owa.gif" class="fist" alt="Fist">
+
+</body>
+</html>
